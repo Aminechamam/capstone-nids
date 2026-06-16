@@ -1,0 +1,12 @@
+﻿# Raw datasets (download separately, see README)
+data/
+*.parquet
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db

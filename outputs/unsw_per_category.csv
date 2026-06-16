@@ -1,0 +1,28 @@
+Model,Category,N samples,Detection rate
+Isolation Forest,Analysis,677,0.9202
+Isolation Forest,Backdoor,583,0.9194
+Isolation Forest,DoS,4089,0.875
+Isolation Forest,Exploits,11132,0.6848
+Isolation Forest,Fuzzers,6062,0.52
+Isolation Forest,Generic,18871,0.9855
+Isolation Forest,Reconnaissance,3496,0.5735
+Isolation Forest,Shellcode,378,0.4974
+Isolation Forest,Worms,44,0.7955
+Autoencoder,Analysis,677,0.8582
+Autoencoder,Backdoor,583,0.9022
+Autoencoder,DoS,4089,0.7241
+Autoencoder,Exploits,11132,0.5955
+Autoencoder,Fuzzers,6062,0.3202
+Autoencoder,Generic,18871,0.9805
+Autoencoder,Reconnaissance,3496,0.1799
+Autoencoder,Shellcode,378,0.0582
+Autoencoder,Worms,44,0.4091
+MCD,Analysis,677,0.9911
+MCD,Backdoor,583,0.9331
+MCD,DoS,4089,0.9198
+MCD,Exploits,11132,0.8393
+MCD,Fuzzers,6062,0.5394
+MCD,Generic,18871,0.9909
+MCD,Reconnaissance,3496,0.5921
+MCD,Shellcode,378,0.5079
+MCD,Worms,44,0.7955
